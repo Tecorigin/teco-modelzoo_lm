@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "source_commit": "d28ce49ed2febaac9cfb4d4d9cda661c2bfe150d",
+  "core_sha256": "d43a93e7e42b355643153b425986f660ee4821f0ef5adb5fe946c0f44955b013",
+  "extension_sha256": "79ccee58dcaeeb8c5a7e52816da3d39561bcdc8e9d3ce327e099a3b994ea8681",
+  "built_root": "/root/tmpwork/c55/verify/src (build tree)",
+  "verified_at": "2026-10-26T04:20:00Z",
+  "note": "Tested bundle is SHIPPED in model_adaptations/Gemma4SCUdoudui/ops_bundle/tecoops (libteco_ops.so + _torch_ext*.so + __init__.py + BUNDLE.json); run.sh puts it first on PYTHONPATH/LD_LIBRARY_PATH and stays fail-closed if it is missing. The manifest binds these exact bytes because a rebuild on another path yields different bytes. Source commit: d28ce49ed2febaac9cfb4d4d9cda661c2bfe150d.",
+  "shipped_bundle": "model_adaptations/Gemma4SCUdoudui/ops_bundle/tecoops"
+}
